@@ -1,0 +1,11 @@
+Original 1: OMG!!! This movie is AMAZING 😍!!!
+Cleaned  1: omg movie amazing 😍
+--------------------------------------------------
+Original 2: I can't believe this happened...
+Cleaned  2: cant believe happened
+--------------------------------------------------
+Original 3: Heyyy!!! How are youuuu???
+Cleaned  3: heyyy youuuu
+--------------------------------------------------
+Original 4: This is a simple test sentence.
+Cleaned  4: simple test sentence

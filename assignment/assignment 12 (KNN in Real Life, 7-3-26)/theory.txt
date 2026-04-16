@@ -1,0 +1,40 @@
+1. Working of Netflix-like Recommendation
+Users watch and rate movies
+System finds similar users or similar movies
+Recommends movies liked by nearest neighbors
+🔹 Types:
+User-based filtering → Find similar users
+Item-based filtering → Find similar movies
+
+2. Algorithm
+Represent users and their ratings
+Compute similarity (Euclidean / Cosine)
+Find K nearest neighbors
+Recommend items liked by neighbors
+Output recommended items
+
+3. Example Dataset
+User	Movie A	Movie B	Movie C
+U1	5	3	0
+U2	4	0	0
+U3	1	1	0
+U4	0	5	4
+
+4. Similarity Example (User-based)
+
+👉 Find similar users to U1
+
+Using Euclidean Distance:
+
+Distance(U1, U2) = √[(5-4)² + (3-0)²] = √(1 + 9) = √10
+Distance(U1, U3) = √[(5-1)² + (3-1)²] = √(16 + 4) = √20
+Distance(U1, U4) = √[(5-0)² + (3-5)²] = √(25 + 4) = √29
+
+👉 Closest user = U2
+
+5. Recommendation Logic
+U2 likes Movie A
+U1 hasn’t watched Movie C
+Recommend movies liked by similar users
+
+👉 Example Recommendation: Movie B / C based on neighbors

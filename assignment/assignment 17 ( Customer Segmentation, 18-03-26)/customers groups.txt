@@ -1,0 +1,16 @@
+After clustering (K=5), typical groups are:
+
+1. High Income – High Spending
+→ Premium customers (target for luxury products)
+
+2. High Income – Low Spending
+→ Potential customers (need marketing strategies)
+
+3. Low Income – High Spending
+→ Impulsive buyers
+
+4. Low Income – Low Spending
+→ Budget customers
+
+5. Average Income – Average Spending
+→ General customers

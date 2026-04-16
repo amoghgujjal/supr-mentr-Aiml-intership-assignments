@@ -1,0 +1,12 @@
+Enter your name: Amogh Gujjal
+Enter your age: 22
+Enter your hobby: Reading books
+
+===== USER PROFILE =====
+Name   : Amogh Gujjal
+Age    : 22
+Status : Adult 💼
+Hobby  : Reading books
+
+✨ Personalized Message:
+Hi Amogh Gujjal, as a Adult 💼, it's awesome that you love Read books!

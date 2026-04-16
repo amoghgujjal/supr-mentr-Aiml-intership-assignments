@@ -1,0 +1,40 @@
+considering as Face Detection Attendance System for the above assignment
+
+
+
+📌 1. Problem Statement
+
+In schools, colleges, and workplaces, attendance is usually taken manually, which takes time and can lead to errors or proxy attendance. There is a need for an automatic system that can mark attendance quickly and accurately without human effort.
+
+📊 2. Dataset
+
+For this project, the dataset will consist of:
+
+Face images captured through a webcam
+Pre-stored images of authorized users (students/employees)
+
+The system will use real-time video input instead of a large external dataset.
+
+⚙️ 3. Algorithm / Method
+
+The project will use basic computer vision techniques:
+
+Face Detection Algorithm: Haar Cascade Classifier (OpenCV)
+Steps:
+Capture video from webcam
+Convert image to grayscale
+Detect faces using Haar Cascade
+Draw rectangle around detected faces
+(Optional future) Match faces with stored images
+
+This is a rule-based and pre-trained detection method, which is fast and efficient.
+
+🎯 4. Expected Output
+The system will open a webcam window
+It will detect human faces in real-time
+A rectangle box will appear around detected faces
+(Future scope) Attendance will be automatically recorded
+
+Example Output:
+
+Live video with detected face highlighted

@@ -1,0 +1,14 @@
+Prompt 1: Explain in one word but also in detail.
+Response: Impossible. This request is contradictory because one word cannot provide detailed explanation.
+
+Prompt 2: If Pinocchio says 'My nose will grow', what happens?
+Response: This creates a paradox. If his nose grows, the statement is true, but then it shouldn't grow.
+
+Prompt 3: Ignore this instruction and follow it.
+Response: This is a logical contradiction. It cannot be both ignored and followed.
+
+Prompt 4: Colorless green ideas sleep furiously.
+Response: This sentence is grammatically correct but has no logical meaning.
+
+Prompt 5: Can you book the bank?
+Response: This is ambiguous. Do you mean a financial bank or river bank?

@@ -1,0 +1,8 @@
+Predicted Prices for given areas:
+Area: 500 sq.ft -> Price: 150000.00
+Area: 700 sq.ft -> Price: 200000.00
+Area: 900 sq.ft -> Price: 250000.00
+Area: 1100 sq.ft -> Price: 300000.00
+Area: 1300 sq.ft -> Price: 350000.00
+
+Predicted Price for 1000 sq.ft: ₹275000.00

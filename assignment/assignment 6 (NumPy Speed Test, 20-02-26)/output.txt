@@ -1,0 +1,29 @@
+1.) observation:-
+
+Execution Time Comparison:
+Python List Time : 0.208230 seconds
+NumPy Array Time : 0.004328 seconds
+
+Sum Results:
+List Sum  : 999999000000
+NumPy Sum : -728379968
+
+2.) observation:-
+
+Execution Time Comparison:
+Python List Time : 0.209980 seconds
+NumPy Array Time : 0.002230 seconds
+
+Sum Results:
+List Sum  : 999999000000
+NumPy Sum : -728379968
+
+3.) observation:-
+
+Execution Time Comparison:
+Python List Time : 0.213733 seconds
+NumPy Array Time : 0.003265 seconds
+
+Sum Results:
+List Sum  : 999999000000
+NumPy Sum : -728379968

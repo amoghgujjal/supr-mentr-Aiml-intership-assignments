@@ -1,0 +1,11 @@
+OUTPUT:
+
+
+Image Shape: (300, 400, 3)
+Total Pixels: 360000
+Data Type: uint8
+Pixel at (0,0): [123 45 67]
+
+Blue channel shape: (300, 400)
+Green channel shape: (300, 400)
+Red channel shape: (300, 400)

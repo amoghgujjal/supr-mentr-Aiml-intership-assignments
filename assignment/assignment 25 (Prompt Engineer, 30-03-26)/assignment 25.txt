@@ -1,0 +1,26 @@
+1. Resume Prompt
+Weak Prompt
+"Make my resume better"
+Strong Prompt
+"Create a professional resume for a Computer Science student with skills in Python, Machine Learning, and Web Development. Include sections: Summary, Skills, Projects, Education, and Certifications. Highlight one ML project and one web app. Keep it ATS-friendly and within 1 page."
+
+2. Business Idea Prompt
+Weak Prompt
+"Give me a business idea"
+Strong Prompt
+"Suggest 3 innovative business ideas for a college student in India with a low budget (under ₹10,000). Each idea should include problem, solution, target customers, and revenue model. Focus on tech or AI-based ideas."
+
+3. Study Plan Prompt
+Weak Prompt
+"Help me study"
+Strong Prompt
+"Create a 4-week study plan to learn Machine Learning for a beginner. Allocate 2 hours per day, include topics, resources, and weekly goals. Add revision and mini-projects at the end of each week."
+
+4. Comparison: Weak vs Strong Prompts
+
+Aspect	         Weak Prompt	                   Strong Prompt
+Clarity	         Vague and unclear	           Specific and detailed
+Context	         No background given	           Includes user context
+Output Quality	 Generic response	           Structured and useful
+Control	         No control over format	           Defines format and constraints
+Example	         "Write something"	           "Write a 1-page formal email requesting internship"

@@ -1,0 +1,9 @@
+
+OUTPUT:
+
+| Filter    | Before       | After Effect  |
+| --------- | ------------ | ------------- |
+| Grayscale | Color image  | Black & white |
+| Blur      | Sharp image  | Smooth/soft   |
+| Edge      | Normal image | Only edges    |
+

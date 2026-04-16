@@ -1,0 +1,13 @@
+OUTPUT:-
+
+
+Bot: Hello! Type 'bye' to exit.
+You: hello
+Bot: Hi there!
+
+You: how are you
+Bot: I am fine, thank you!
+
+You: bye
+Bot: Goodbye! Have a nice day.
+

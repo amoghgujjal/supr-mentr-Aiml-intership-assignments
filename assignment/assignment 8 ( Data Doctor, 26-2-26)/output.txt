@@ -1,0 +1,25 @@
+Original Dataset:
+
+     Name  Math  Science  English
+0    Asha    85       80     82.0
+1     Raj    92       90      NaN
+2   Meena    78       70     75.0
+3  Vikram    88       87      NaN
+4     NaN    95       89     93.0
+
+Cleaned Dataset:
+
+      Name  Math  Science    English
+0     asha    85       80  82.000000
+1      raj    92       90  83.333333
+2    meena    78       70  75.000000
+3   vikram    88       87  83.333333
+4  unknown    95       89  93.000000
+
+Remaining Missing Values:
+
+Name       0
+Math       0
+Science    0
+English    0
+dtype: int64

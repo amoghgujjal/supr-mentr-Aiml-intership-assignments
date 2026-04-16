@@ -1,0 +1,3 @@
+output:- 
+
+Predicted Marks for 9 hours study: 91.25

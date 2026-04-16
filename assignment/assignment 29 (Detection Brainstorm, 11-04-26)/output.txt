@@ -1,0 +1,12 @@
+OUTPUT :
+
+
+Camera opens
+When face appears → rectangle drawn
+
+Example:
+
+[ Face detected ]
+┌───────────┐
+│   🙂 Face │
+└───────────┘

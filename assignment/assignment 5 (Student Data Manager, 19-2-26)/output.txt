@@ -1,0 +1,21 @@
+Enter student name: Amogh Gujjal
+Enter marks: 99
+Enter student name: Muzammil Raza
+Enter marks: 85
+Enter student name: Azfar
+Enter marks: 30
+Enter student name: Ashfaq
+Enter marks: 55
+Enter student name: Abdul Rehman
+Enter marks: 65
+
+--- Student Details ---
+Amogh Gujjal : Marks = 99.0, Grade = A
+Muzammil Raza : Marks = 85.0, Grade = B
+Azfar : Marks = 30.0, Grade = F
+Ashfaq : Marks = 55.0, Grade = D
+Abdul Rehman : Marks = 65.0, Grade = C
+
+--- Results ---
+Topper : Amogh Gujjal (99.0 marks)
+Class Average : 66.80

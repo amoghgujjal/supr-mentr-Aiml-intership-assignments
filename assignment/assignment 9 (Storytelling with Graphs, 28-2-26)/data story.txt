@@ -1,0 +1,11 @@
+Data Story (Trends Analysis)
+
+1. The bar chart shows that student D has the highest marks, while student C has the lowest.
+
+2. The pie chart indicates that marks are fairly evenly distributed, with no extreme dominance by a single student.
+
+3. The histogram shows most students scoring between 80–90, indicating a consistent performance range.
+
+4. There are no extreme outliers, suggesting balanced academic performance.
+
+5. Overall, the class performance is good and slightly above average, with most students achieving high scores.

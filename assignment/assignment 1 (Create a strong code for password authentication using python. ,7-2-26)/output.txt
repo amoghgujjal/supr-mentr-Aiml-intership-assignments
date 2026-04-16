@@ -1,0 +1,47 @@
+1. Register
+2. Login
+3. Exit
+Enter choice: 1
+Enter username: amogh gujjal
+Enter password: amogh123
+Weak password! Use strong password.
+
+1. Register
+2. Login
+3. Exit
+Enter choice: 1
+Enter username: amogh gujjal
+Enter password: Amogh@123
+Registration successful!
+
+1. Register
+2. Login
+3. Exit
+Enter choice: 2
+Enter username: amogh gujjal
+Enter password: Amogh@123
+Login successful!
+
+1. Register
+2. Login
+3. Exit
+Enter choice: 2
+Enter username: amogh gujjal
+Enter password: amogh13
+Wrong password! Attempts left: 2
+Re-enter password: huyuvu
+Wrong password! Attempts left: 1
+Re-enter password: yhjhv
+Account locked!
+
+1. Register
+2. Login
+3. Exit
+Enter choice: 2
+Enter username: amogh gujjal
+Enter password: adwd
+Wrong password! Attempts left: 2
+Re-enter password: wdw
+Wrong password! Attempts left: 1
+Re-enter password: Amogh@123
+Login successful!

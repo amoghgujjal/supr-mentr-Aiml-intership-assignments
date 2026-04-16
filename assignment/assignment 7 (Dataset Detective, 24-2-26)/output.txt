@@ -1,0 +1,24 @@
+Top 5 Rows:
+     Name  Math  Science  English
+0    Asha    85       80       82
+1     Raj    92       90       91
+2   Meena    78       70       75
+3  Vikram    88       85       87
+4    Sita    95       89       93
+
+Highest Values in Each Column:
+Math       95
+Science    90
+English    93
+dtype: int64
+
+Column with highest value: Math
+Highest value: 95
+
+Missing Values Count:
+Name       0
+Math       0
+Science    0
+English    0
+dtype: int64
+​

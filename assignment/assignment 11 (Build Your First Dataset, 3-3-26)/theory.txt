@@ -1,0 +1,10 @@
+1. features and label
+
+Feature (Input) → Independent variable (Study Hours).
+Label (Output) → Dependent variable (Marks).
+
+2. Relationship Explanation
+
+The relationship between study hours and marks is linear.
+As study hours increase, marks also increase.
+This is a positive correlation.

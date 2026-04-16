@@ -1,0 +1,15 @@
+Review 1: This product is amazing, I love it!
+Sentiment: Positive 😊
+--------------------------------------------------
+Review 2: Worst experience ever, very disappointed.
+Sentiment: Negative 😡
+--------------------------------------------------
+Review 3: It is okay, not great but not bad.
+Sentiment: Positive 😊
+--------------------------------------------------
+Review 4: Absolutely fantastic service and quality!
+Sentiment: Positive 😊
+--------------------------------------------------
+Review 5: The item is bad and broke quickly.
+Sentiment: Negative 😡
+--------------------------------------------------

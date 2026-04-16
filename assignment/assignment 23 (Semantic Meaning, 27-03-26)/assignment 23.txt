@@ -1,0 +1,34 @@
+Explanation:-
+
+Semantic Similarity refers to the degree to which two words have similar meanings or are related in context.
+
+Measured using techniques like:
+Word embeddings (Word2Vec, GloVe)
+Cosine similarity
+Lexical databases (WordNet)
+
+ Word Pairs with Explanation
+1. Car – Automobile
+Type: Synonyms
+Explanation: Both refer to a motor vehicle used for transportation
+Similarity: Very High (≈ 1.0)
+
+2. Happy – Joyful
+Type: Synonyms
+Explanation: Both express positive emotions and happiness
+Similarity: Very High
+
+3. Teacher – Student
+Type: Related (Functional relationship)
+Explanation: A teacher imparts knowledge, while a student receives it
+Similarity: Moderate
+
+4. Dog – Cat
+Type: Similar category (Animals)
+Explanation: Both are domestic animals (pets) but different species
+Similarity: Moderate
+
+5. Hot – Cold
+Type: Antonyms
+Explanation: Opposite meanings related to temperature
+Similarity: Low (or negative)

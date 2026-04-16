@@ -1,0 +1,94 @@
+1. Objective
+
+To analyze 20 messy sentences containing slang, emojis, and typos, and identify the preprocessing steps required for cleaning text data in NLP.
+
+2. Messy Sentences with Issues Identified
+No.	Sentence	Slang	Emojis	Typos
+1	omg this movie is lit 🔥	omg, lit	🔥	–
+2	i cant beleive this happnd 😭	–	😭	beleive, happnd
+3	lol that was sooo funny 😂😂	lol, sooo	😂	–
+4	brb going to the store	brb	–	–
+5	this is awsome!!!	–	–	awsome
+6	idk what u mean 🤔	idk, u	🤔	–
+7	yesss!!! i luv it ❤️	luv	❤️	–
+8	wat is this bro??	wat	–	wat
+9	gonna watch netflix rn 🍿	gonna, rn	🍿	–
+10	heyyy how r uuu??	r, uuu	–	heyyy, uuu
+11	that was terrble service 😡	–	😡	terrble
+12	thx for ur help 🙏	thx, ur	🙏	–
+13	dis is not gud	dis, gud	–	dis, gud
+14	im sooo tired rn 😴	sooo, rn	😴	–
+15	pls send me d details	pls, d	–	–
+16	u did gr8 job 👍	u, gr8	👍	–
+17	its nt working properly	nt	–	nt
+18	i wll try agin	–	–	wll, agin
+19	bcoz of rain game canceld 🌧️	bcoz	🌧️	canceld
+20	omg!! this is crazzyyy 🤯	omg	🤯	crazzyyy
+
+3. Types of Issues Identified
+
+A. Slang / Informal Words
+omg → oh my god
+lol → laughing out loud
+brb → be right back
+idk → I don’t know
+rn → right now
+u → you
+
+B. Emojis
+Express emotions (😂 😭 😡 ❤️ 🤯)
+May carry sentiment information
+
+C. Typos / Misspellings
+beleive → believe
+happnd → happened
+awsome → awesome
+terrble → terrible
+
+4. Required Preprocessing Steps
+
+1. Lowercasing
+Convert all text to lowercase
+Example: “OMG” → “omg”
+
+2. Remove / Handle Emojis
+Option 1: Remove emojis
+Option 2: Convert to text (😂 → “happy”)
+
+3. Slang Normalization
+Replace slang with proper words
+Example:
+“u” → “you”
+“gr8” → “great”
+
+4. Spell Correction
+Fix typos using libraries (TextBlob, autocorrect)
+Example: “beleive” → “believe”
+
+5. Remove Punctuation
+Remove symbols like !!!, ??
+Example: “awesome!!!” → “awesome”
+
+6. Remove Repeated Characters
+Normalize elongated words
+Example: “soooo” → “so”
+
+7. Tokenization
+Split sentence into words
+Example: “i love it” → [i, love, it]
+
+8. Stopword Removal
+Remove common words (is, the, and)
+Improves model performance
+
+9. Lemmatization / Stemming
+Convert words to root form
+Example: “running” → “run”
+
+5. Example Transformation
+
+Original:
+“omg this is crazzyyy 😂”
+
+After Preprocessing:
+“oh my god this is crazy”

@@ -1,0 +1,18 @@
+Dataset Preview:
+
+  label                                       message
+0   ham                Go until jurong point, crazy..
+1  spam  Free entry in 2 a wkly comp to win FA Cup...
+2   ham                     U dun say so early hor...
+3  spam      WINNER!! As a valued network customer...
+4   ham                           I'll call you later
+
+Accuracy: 0.67
+
+Confusion Matrix:
+ [[1 1]
+ [0 1]]
+
+New Message: You have won a free lottery!
+Prediction: ham
+​

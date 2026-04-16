@@ -1,0 +1,32 @@
+1. ML Problems in College Domain
+🔹 Problem 1: Student Performance Prediction
+Input → Study hours, attendance, previous marks
+Output → Predicted final marks / grade
+🔹 Problem 2: Dropout Prediction
+Input → Attendance, grades, socio-economic data
+Output → Dropout risk (Yes/No)
+🔹 Problem 3: Course Recommendation System
+Input → Student interests, past courses, performance
+Output → Recommended courses
+
+2. ML Problems in Healthcare Domain
+🔹 Problem 1: Disease Prediction
+Input → Symptoms, age, medical history
+Output → Possible disease (e.g., diabetes, heart disease)
+🔹 Problem 2: Patient Readmission Prediction
+Input → Treatment history, hospital stay details
+Output → Probability of readmission
+🔹 Problem 3: Medical Image Classification
+Input → X-ray / MRI images
+Output → Disease detection (e.g., tumor present or not)
+
+3. ML Problems in Shopping Domain
+🔹 Problem 1: Product Recommendation System
+Input → User browsing history, purchase history
+Output → Suggested products
+🔹 Problem 2: Price Prediction
+Input → Product features, demand, season
+Output → Optimal product price
+🔹 Problem 3: Customer Segmentation
+Input → Purchase behavior, spending patterns
+Output → Customer groups (e.g., high-value, low-value)
